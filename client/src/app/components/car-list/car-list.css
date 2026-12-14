@@ -1,0 +1,160 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  direction: rtl; /* יישור לימין */
+}
+
+.title {
+  text-align: center;
+  color: #333;
+  margin-bottom: 40px;
+  font-weight: 300;
+}
+
+.car-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.car-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.car-card:hover {
+  transform: translateY(-5px);
+}
+
+.car-header {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.model-name {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.car-level {
+  background: #f0f0f0;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+/* עיצוב התמונה */
+.car-image-container {
+  width: 100%;
+  height: 200px;
+  background-color: #fcfcfc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.car-img {
+  max-width: 90%;
+  max-height: 90%;
+  object-fit: contain;
+}
+
+.no-image-placeholder {
+  text-align: center;
+  color: #ccc;
+}
+
+.no-image-placeholder mat-icon {
+  font-size: 60px;
+  width: 60px;
+  height: 60px;
+}
+
+/* סידור המפרט הטכני */
+.specs-row {
+  display: flex;
+  justify-content: space-around;
+  padding: 15px;
+  background: #fafafa;
+  border-top: 1px solid #eee;
+}
+
+.spec-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.spec-item mat-icon {
+  color: #888;
+  font-size: 20px;
+}
+
+/* מחיר וכפתור */
+.price-section {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price-value {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.btn-rent {
+  background: #333;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-rent:hover {
+  background: #555;
+}
+
+/* עיצוב הטוען (Spinner) */
+.loader-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  gap: 20px;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #f3f3f3;
+  border-top: 5px solid #333; /* צבע העיגול המסתובב */
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loader-container p {
+  color: #666;
+  font-size: 1.1rem;
+}

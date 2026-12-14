@@ -1,0 +1,33 @@
+<div class="login-wrapper">
+    <div class="login-box">
+
+        <div class="login-header">
+            <h2>התחברות ל-DriveNet</h2>
+            <p>שמחים שחזרת אלינו!</p>
+        </div>
+
+        <form>
+            <div class="input-group">
+                <label>מספר תעודת זהות</label>
+                <input type="number" [(ngModel)]="userId" name="userId" placeholder="הכנס ת.ז.">
+            </div>
+
+            <div class="input-group">
+                <label>סיסמה</label>
+                <input type="password" [(ngModel)]="password" name="password" placeholder="הכנס סיסמה">
+            </div>
+
+            <p *ngIf="errorMessage" style="color: red; text-align: center; font-size: 0.9rem;">
+                {{errorMessage}}
+            </p>
+
+            <button type="button" class="login-btn" (click)="onLogin()">כניסה</button>
+
+            <div class="login-footer">
+                <span>עדיין לא רשום?</span>
+                <a routerLink="/register">צור חשבון חדש</a>
+            </div>
+        </form>
+
+    </div>
+</div>

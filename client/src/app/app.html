@@ -1,0 +1,52 @@
+<div dir="rtl" style="font-family: 'Segoe UI', Tahoma, sans-serif;">
+  
+  <nav style="background: #2c3e50; color: white; padding: 1rem 2rem; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 2px 5px rgba(0,0,0,0.2);">
+    
+    <div style="font-size: 1.5rem; font-weight: bold; color: #f1c40f;">DriveNet</div>
+
+    <div style="display: flex; gap: 30px;">
+      <a routerLink="/home" routerLinkActive="active" style="color: white; text-decoration: none; font-weight: 500;">דף הבית</a>
+      <a routerLink="/cars" routerLinkActive="active" style="color: white; text-decoration: none; font-weight: 500;">צי הרכבים</a>
+      <a routerLink="/about" routerLinkActive="active" style="color: white; text-decoration: none; font-weight: 500;">אודותינו</a>
+    </div>
+
+    <div>
+      <button class="btn-login-nav" routerLink="/login" style="background: #f1c40f; border: none; padding: 8px 15px; border-radius: 5px; cursor: pointer; font-weight: bold;">התחברות</button>
+    </div>
+  </nav>
+
+  <div style="padding: 20px;">
+    <router-outlet></router-outlet>
+  </div>
+
+<footer class="main-footer" dir="rtl">
+  <div class="footer-content">
+    
+    <div class="footer-section about">
+      <h2 class="footer-logo">DriveNet</h2>
+      <p>חוויית השכרת הרכב המובילה בישראל. רכבי יוקרה, שירות פרימיום ומחירים הוגנים.</p>
+    </div>
+
+    <div class="footer-section links">
+      <h3>ניווט מהיר</h3>
+      <ul>
+        <li><a routerLink="/home">דף הבית</a></li>
+        <li><a routerLink="/cars">צי הרכבים</a></li>
+        <li><a routerLink="/about">אודותינו</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section contact">
+      <h3>צור קשר</h3>
+      <p>📍 רחוב המלאכה 12, תל אביב</p>
+      <p>📞 03-1234567</p>
+      <p>✉️ support@drivenet.co.il</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 DriveNet - כל הזכויות שמורות</p>
+  </div>
+</footer>
+
+</div>

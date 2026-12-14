@@ -1,0 +1,75 @@
+<div class="container" dir="rtl" *ngIf="car">
+  <div class="back-nav">
+    <button class="btn-back" routerLink="/cars">
+      <mat-icon>arrow_forward</mat-icon>
+      חזרה לצי הרכבים
+    </button>
+  </div>
+
+  <div class="main-grid">
+    <div class="car-preview">
+      <div class="image-holder">
+        <img [src]="car.imageUrl" alt="car">
+      </div>
+      <div class="info-content">
+        <h2>דגם רכב #{{car.code}}</h2>
+        
+        <div class="specs-table">
+          <div class="spec-row">
+            <span class="label">רמת גימור:</span>
+            <span class="value">{{car.level}}</span>
+          </div>
+          <div class="spec-row">
+            <span class="label">מספר מושבים:</span>
+            <span class="value">{{car.numSeats}}</span>
+          </div>
+          <div class="spec-row">
+            <span class="label">מחיר ליום:</span>
+            <span class="value">{{car.priceForDay}} ₪</span>
+          </div>
+          <div class="spec-row promo">
+            <span class="label">מבצע (3+ ימים):</span>
+            <span class="value">{{car.priceForThreeDaysAndMore}} ₪</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="order-form">
+      <h3>פרטי הזמנה</h3>
+      
+      <div class="input-group">
+        <label>תאריך התחלה</label>
+        <input type="date" lang="he" [min]="today" [max]="maxDate" 
+               [(ngModel)]="rentRequest.startDate" (change)="calculateTotal()">
+      </div>
+
+      <div class="input-group">
+        <label>תאריך סיום</label>
+        <input type="date" lang="he" [min]="rentRequest.startDate || today" [max]="maxDate" 
+               [(ngModel)]="rentRequest.endDate" (change)="calculateTotal()">
+      </div>
+
+      <div class="input-group">
+        <label>מטרת הנסיעה</label>
+        <input type="text" placeholder="למה משמש הרכב?" [(ngModel)]="rentRequest.goal">
+      </div>
+
+      <div class="summary" *ngIf="totalPrice > 0">
+        <div class="summary-row">
+          <span>סה"כ ימים:</span>
+          <span>{{totalDays}}</span>
+        </div>
+        <div class="summary-row total">
+          <span>לתשלום:</span>
+          <span>{{totalPrice}} ₪</span>
+        </div>
+      </div>
+
+      <button class="btn-confirm" [disabled]="!isFormValid" (click)="submitOrder()">
+        <span>אשר הזמנה ותשלום</span>
+        <mat-icon>check_circle</mat-icon>
+      </button>
+    </div>
+  </div>
+</div>

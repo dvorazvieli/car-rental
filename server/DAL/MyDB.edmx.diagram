@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="8e483f0f34bc4e2b920d8e6679f0279e" Name="Diagram1">
+        <EntityTypeShape EntityType="CarsDBModel.Cities" Width="1.5" PointX="0.5" PointY="0.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="CarsDBModel.Payments" Width="1.5" PointX="0.5" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="CarsDBModel.Rents" Width="1.5" PointX="4.625" PointY="0.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="CarsDBModel.Cars" Width="1.5" PointX="4.625" PointY="3.625" />
+        <AssociationConnector Association="CarsDBModel.FK_Rents_Cars" />
+        <EntityTypeShape EntityType="CarsDBModel.Customers" Width="1.5" PointX="2.75" PointY="0.75" />
+        <AssociationConnector Association="CarsDBModel.FK_Customers_Cities" />
+        <AssociationConnector Association="CarsDBModel.FK_Customers_Payments" />
+        <AssociationConnector Association="CarsDBModel.FK_Rents_Customers" />
+        </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

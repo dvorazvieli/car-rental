@@ -1,0 +1,113 @@
+.main-footer {
+  background-color: #1a252f; /* צבע כחול-כהה התואם ללוגו DriveNet */
+  color: white;
+  padding: 50px 0 20px 0;
+  margin-top: 50px;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  /* שינוי ל-space-between כדי להרחיק את הטורים זה מזה */
+  justify-content: space-between; 
+  flex-wrap: wrap;
+  padding: 0 40px;
+  /* רווח קבוע בין הטורים למניעת צפיפות */
+  gap: 60px; 
+}
+
+/* הגדרות הטור הימני (אודות) */
+.footer-section.about {
+  flex: 1.5; /* נותן לטור הזה מעט יותר נפח */
+  min-width: 280px;
+}
+
+.footer-section.about p {
+  /* הגבלת רוחב התיאור כדי שלא יתקרב לניווט המהיר */
+  max-width: 320px; 
+  line-height: 1.6;
+  opacity: 0.8;
+  margin-top: 10px;
+}
+
+/* הגדרות כלליות לכל הטורים */
+.footer-section {
+  flex: 1;
+  margin-bottom: 30px;
+  min-width: 200px;
+}
+
+.footer-logo {
+  color: #ffcc00; /* זהב התואם לכפתור ההתחברות */
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.footer-section h3 {
+  color: #ffcc00;
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+/* רשימת הקישורים (ניווט מהיר) */
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 12px;
+}
+
+.footer-section ul li a {
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  opacity: 0.8;
+}
+
+.footer-section ul li a:hover {
+  color: #ffcc00;
+  opacity: 1;
+  padding-right: 8px; /* אפקט תזוזה קטן בעברית */
+}
+
+/* טור צור קשר */
+.footer-section.contact p {
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  opacity: 0.9;
+}
+
+/* פס זכויות יוצרים בתחתית */
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 25px;
+  margin-top: 30px;
+  font-size: 0.85rem;
+  opacity: 0.6;
+  letter-spacing: 1px;
+}
+
+/* התאמה רספונסיבית לניידים */
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .footer-section.about p {
+    margin: 10px auto; /* מרכוז הטקסט בנייד */
+  }
+
+  .footer-section ul li a:hover {
+    padding-right: 0;
+  }
+}

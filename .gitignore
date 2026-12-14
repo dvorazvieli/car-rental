@@ -1,0 +1,12 @@
+# server
+bin/
+obj/
+.vs/
+packages/
+*.user
+*.ldf
+# client
+node_modules/
+dist/
+.angular/
+Thumbs.db

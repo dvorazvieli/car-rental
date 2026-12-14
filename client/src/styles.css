@@ -1,0 +1,10 @@
+/* פונט מודרני ודק */
+@import url('https://fonts.googleapis.com/css2?family=Assistant:wght@200;400;600&display=swap');
+
+body {
+  font-family: 'Assistant', sans-serif !important;
+  background-color: #fcfcfc; /* לבן כמעט לגמרי */
+  color: #333;
+  margin: 0;
+  direction: rtl;
+}

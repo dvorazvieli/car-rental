@@ -1,0 +1,45 @@
+<div class="container" dir="rtl">
+  <h1 class="title">בחר את הרכב המושלם עבורך</h1>
+
+  @if (isLoading) {
+    <div class="loader-container">
+      <div class="spinner"></div>
+      <p>טעינה...</p>
+    </div>
+  } @else {
+    <div class="car-grid">
+      <div class="car-card" *ngFor="let car of cars">
+        <div class="car-header">
+          <span class="model-name">דגם רכב #{{car.code}}</span>
+          <span class="car-level">רמה: {{car.level}}</span>
+        </div>
+        
+        <div class="car-image-container">
+          @if (car.imageUrl) {
+            <img [src]="car.imageUrl" class="car-img" alt="car">
+          } @else {
+            <div class="no-image-placeholder">
+              <mat-icon>directions_car</mat-icon>
+            </div>
+          }
+        </div>
+
+        <div class="specs-row">
+          <div class="spec-item"><mat-icon>event_seat</mat-icon><span>{{car.numSeats}} מושבים</span></div>
+          <div class="spec-item"><mat-icon>settings</mat-icon><span>אוטומטי</span></div>
+        </div>
+
+        <div class="price-section">
+          <div class="price-box">
+            <span class="price-label">מחיר ליום</span>
+            <div class="price-value">{{car.priceForDay}}₪</div>
+          </div>
+          <button class="btn-rent" [routerLink]="['/car-details', car.code]">
+            <span>הזמן עכשיו</span>
+            <mat-icon>arrow_back</mat-icon>
+          </button>
+        </div>
+      </div>
+    </div>
+  }
+</div>

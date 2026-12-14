@@ -1,0 +1,88 @@
+.hero-section {
+  background: linear-gradient(to left, rgba(0,0,0,0.8), rgba(0,0,0,0.2)), 
+              url('/main-car.webp'); 
+  background-size: cover;
+  background-position: center;
+  height: 90vh;
+  display: flex;
+  
+  /* התיקון המדויק: */
+  justify-content: flex-start; /* ב-RTL, התחלה (start) היא צד ימין */
+  align-items: flex-start;    /* הצמדה לחלק העליון */
+  padding: 60px 8% 0 0;       /* 60px מלמעלה, 8% מהצד הימני */
+  
+  color: white;
+}
+
+.hero-content {
+  max-width: 600px;
+  animation: fadeIn 1.2s ease-out;
+}
+
+.main-title {
+  font-size: 5rem;
+  font-weight: 900;
+  margin-bottom: 0.5rem;
+  letter-spacing: -2px;
+  color: #fff;
+}
+
+.sub-title {
+  font-size: 2rem;
+  font-weight: 300;
+  margin-bottom: 1.5rem;
+  color: #3498db; /* נגיעה של צבע חי */
+}
+
+.description {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin-bottom: 2.5rem;
+  align-content: center;
+  width: 400px;
+  opacity: 0.9;
+}
+
+.action-area {
+  display: flex;
+  gap: 15px;
+}
+
+.primary-btn {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 15px 35px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.primary-btn:hover {
+  background: #2980b9;
+  transform: translateY(-3px);
+}
+
+.secondary-btn {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+  padding: 15px 35px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.secondary-btn:hover {
+  background: white;
+  color: black;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateX(30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
